@@ -315,7 +315,7 @@ Panel {
     }
   }
 
-  KeyboardPanel {
+  BarAttachedPanel {
     id: popup
     anchorItem: root.anchorItem
     owner: root.barIdentity
